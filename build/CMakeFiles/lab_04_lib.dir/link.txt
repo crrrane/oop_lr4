@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblab_04_lib.a CMakeFiles/lab_04_lib.dir/main.cpp.o
+/usr/bin/ranlib liblab_04_lib.a

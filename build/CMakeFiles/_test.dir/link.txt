@@ -1,0 +1,1 @@
+/usr/local/bin/c++ CMakeFiles/_test.dir/_test.cpp.o -o _test  lib/libgtest_main.a liblab_04_lib.a lib/libgtest.a 
